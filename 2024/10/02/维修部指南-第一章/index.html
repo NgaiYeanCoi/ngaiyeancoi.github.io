@@ -1,0 +1,1415 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/data/image/apple-touch-icon.png">
+  <link rel="icon" href="/data/image/favicon.ico">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#333333">
+  <meta name="author" content="NgaiYeanCoi">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="面向校园维修部成员的硬件基础入门材料，涵盖 CPU、内存、BIOS 与电脑维修基础。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="白云学院维修部指南：硬件性能基础">
+<meta property="og:url" content="https://blog.nyc1.xyz/2024/10/02/%E7%BB%B4%E4%BF%AE%E9%83%A8%E6%8C%87%E5%8D%97-%E7%AC%AC%E4%B8%80%E7%AB%A0/index.html">
+<meta property="og:site_name" content="NgaiYeanCoi&#39;s blog">
+<meta property="og:description" content="面向校园维修部成员的硬件基础入门材料，涵盖 CPU、内存、BIOS 与电脑维修基础。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/01-repair-club-poster.jpg">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/02-wooden-bucket-effect.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/03-cpu-frequency.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/04-cpu.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/05-cpu-z.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/06-i3vsi5.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/07-core.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/08-13700k.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/09-i7vs.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/10-i5-12.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/11-12400vs12600-k.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/12-gpu12400vs12600-k.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/13-14genoldnamed.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/14-14gennewnamed.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/15-cpuz-core1.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/16-cpuz-core.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/17-cpuz-xianchen.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/18-cpuz-jiagou.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/19-cpuz-cache.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/20-pc-guide.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/21-pc-guide-cpu.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/22-cpu-z.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/23-cpu-zspd.gif">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/24-task.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/25-image-25.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/26-ddrvs.jpg">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/27-cmd.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/28-image-28.gif">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/29-cpu-z.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/30-image-30.jpg">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/31-image-31.jpg">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/32-jedec.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/33-cl.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/34-pc-guide.png">
+<meta property="og:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/35-b460.png">
+<meta property="article:published_time" content="2024-10-01T20:34:55.000Z">
+<meta property="article:modified_time" content="2026-06-27T10:51:39.753Z">
+<meta property="article:author" content="NgaiYeanCoi">
+<meta property="article:tag" content="BIOS">
+<meta property="article:tag" content="CPU">
+<meta property="article:tag" content="Campus">
+<meta property="article:tag" content="Hardware">
+<meta property="article:tag" content="Memory">
+<meta property="article:tag" content="PC-Repair">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://blog.nyc1.xyz/assets/posts/campus-hardware-guide/01-repair-club-poster.jpg">
+  
+  
+    <meta name="referrer" content="no-referrer-when-downgrade">
+  
+  
+  <title>白云学院维修部指南：硬件性能基础 - NgaiYeanCoi&#39;s blog</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="/css/minimal.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"blog.nyc1.xyz","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":30,"cursorChar":"_","loop":false,"scope":["home"]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+    
+  
+
+
+
+
+  
+<meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/atom.xml" title="NgaiYeanCoi's blog" type="application/atom+xml">
+</head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>NgaiYeanCoi&#39;s blog</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/" target="_self">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/links/" target="_self">
+                <i class="iconfont icon-link-fill"></i>
+                <span>友链</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>分类</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/tags/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-tags-fill"></i>
+                  <span>标签</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/links/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-link-fill"></i>
+                  <span>友链</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner"
+     style="background: url('/data/image/bg.jpg') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle">白云学院维修部指南：硬件性能基础</span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-author" aria-hidden="true"></i>
+        NgaiYeanCoi
+      </span>
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2024-10-02 04:34" pubdate>
+          2024年10月2日 凌晨
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          9.5k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          80 分钟
+        
+      </span>
+    
+
+    
+    
+      
+        <span id="busuanzi_container_page_pv" style="display: none">
+          <i class="iconfont icon-eye" aria-hidden="true"></i>
+          <span id="busuanzi_value_page_pv"></span> 次
+        </span>
+        
+
+      
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">白云学院维修部指南：硬件性能基础</h1>
+            
+              <p id="updated-time" class="note note-info" style="display: none">
+                
+                  
+                    本文最后更新于 2026-06-27T18:51:39+08:00
+                  
+                  
+
+                
+              </p>
+            
+            
+              <div class="markdown-body">
+                
+                <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><ul>
+<li>介于我在国庆回家的路上在想着怎么样才能让自己的社团成员学习到维修的一些知识呢，我想到了写一篇blog来教你们如何快速的入门。</li>
+<li>作为24届白云学院计协维修部的副部长，具备扎实的电脑维修知识和实践能力是作为维修部成员是必备的素质。我希望这一篇指南可以传承下去让白云学院每一届的维修部的同学都有所受益。</li>
+<li>本指南将从电脑的基础知识入手，详细介绍电脑各个部件的功能与作用，并通过实践拆装电脑、清灰等操作，让大家亲自动手，掌握实用的维修技巧，我们还将深入讲解BIOS的基本概念和常用设置，以及如何重装系统等高级操作。</li>
+<li>此篇适用于广东白云学院计算机协会维修部或者其他部门的每一个成员，以及为有兴趣的同学提供学习指南。</li>
+</ul>
+<!--more-->
+
+
+
+
+<h4 id="计算机协会维修部介绍"><a href="#计算机协会维修部介绍" class="headerlink" title="计算机协会维修部介绍"></a>计算机协会维修部介绍</h4><ul>
+<li>关于维修部的官方宣传图<br><img src="/assets/posts/campus-hardware-guide/01-repair-club-poster.jpg" srcset="/img/loading.gif" lazyload alt="宣传图"></li>
+</ul>
+<h4 id="加入社团你可以获得什么？"><a href="#加入社团你可以获得什么？" class="headerlink" title="加入社团你可以获得什么？"></a>加入社团你可以获得什么？</h4><ul>
+<li>问到这个问题之前也可以问问你自己加入社团的初衷是什么。</li>
+<li>在面试的过程当中我也有随机问想加入计协的同学，有些人回答加入社团可以让你的大学更加完整更加的有仪式感，有些人回答可以跟师兄师姐学习计算机的知识，可以跟着师兄师姐做项目和竞赛（<del>我很菜我没竞赛经验哭哭</del>）等等很多各种各样的回答。</li>
+<li>那么以我为例子学哥在经历一年的大学社团学到了什么获得了什么？<ul>
+<li><strong>拓展自己的人脉</strong>：我认识了各个专业不同的人，当然也认识了很多师兄师姐。</li>
+<li><strong>个人素质的提升</strong>：在部门参与了教学培训工作，增强我的责任感和自信心培养了我的领导能力和口才能力。</li>
+<li><strong>交流的平台</strong>：与同届和师兄师姐分享学习经验心得，拓展自己的视野，共同进步。</li>
+<li><strong>帮助他人</strong>：加入社团之后我能帮助到更多的人，我首先是个非常乐于助人的人。在读大学之前也有很多人帮助过我，不至于处处碰壁。我认为这种美德就应该回馈跟传承下去，如果每个人都喜欢白嫖，那么不会有下一个人捞我一把，这就是我的信仰。如果你觉得你也很感谢别人帮助你那么请帮助下一个需要被帮助的人，让这种美德不断地传递下去。</li>
+</ul>
+</li>
+<li>我认为现在的知识变得越来越廉价，你想要学习什么想要知道什么一问百度一问chatgpt就可以很轻松地获得答案，所以加入社团最重要的不是知识本身，而是你在跟别人交际的时候学习到的一些人情世故，是听不同的人的不同的故事和经验，是你所能交到的朋友，这些无疑是比知识更宝贵的。</li>
+<li>无论你加入社团的目的是什么，请记住他并且坚持下去。</li>
+</ul>
+<h2 id="电脑硬件的基本组成–如何看懂电脑的性能参数"><a href="#电脑硬件的基本组成–如何看懂电脑的性能参数" class="headerlink" title="电脑硬件的基本组成–如何看懂电脑的性能参数"></a>电脑硬件的基本组成–如何看懂电脑的性能参数</h2><ul>
+<li>这里不会过多的去描述各种各样的原理，这些你们上课会学到。<br>而这里会更多的去让你拓展课上老师不会教你的东西，例如CPU（中央处理器），GPU（图形处理器）、RAM（内存条）这些型号为什么这样命名、Intel和AMD怎么去做对比，内存条中的DDR4、DDR5是啥等等会在以下介绍。</li>
+</ul>
+<h3 id="水桶效应"><a href="#水桶效应" class="headerlink" title="水桶效应"></a>水桶效应</h3><ul>
+<li>这里要给同学先引入一个概念called<code>水桶效应</code>或者称<code>短板效应</code>，那么就是你能装的水取决于你木桶的最低处，在计算机性能、网络性能就如同木桶里的水一般等等都能应用到这个概念。</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/02-wooden-bucket-effect.png" srcset="/img/loading.gif" lazyload alt="木桶效应"></p>
+<ul>
+<li><p>对于计算机性能取决于你的最短板，例如说你的固态硬盘M.2 SSD NVME是需要跑到<code>PCIE4.0</code>通道才能发挥出它的所有性能，但是你的主板只支持<code>PCIE3.0</code>，那么你的固态硬盘的性能就会被主板这个短板所限制住。</p>
+</li>
+<li><p>对于网络而言，你的所有交换机、光猫、路由器都是千兆级别的，但是由于你用的网线是百兆的，所以你的短板是在网线上你最大的速率就只能被限制在百兆的环境中。</p>
+</li>
+</ul>
+<hr>
+<h3 id="中央处理器（CPU）"><a href="#中央处理器（CPU）" class="headerlink" title="中央处理器（CPU）"></a>中央处理器（CPU）</h3><ul>
+<li>CPU是电脑的核心，CPU不仅仅是做运算它还控制着电脑各个硬件资源的调度，一个CPU的好坏，直接影响计算机性能的高低。</li>
+</ul>
+<p> <img src="/assets/posts/campus-hardware-guide/03-cpu-frequency.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li>一般长这样</li>
+</ul>
+<p> <img src="/assets/posts/campus-hardware-guide/04-cpu.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li>要想了解CPU的性能参数有哪些，我们可以下载<a target="_blank" rel="noopener" href="https://www.cpuid.com/softwares/cpu-z.html">CPU-Z</a>来查询自己的CPU型号来一览CPU的性能参数，不仅如此用这个工具还可以查询到主板、内存、SPD(可以看内存的一些预设以及插槽)、显卡还能用这个软件做一些简单的跑分来对比同型号的性能差异来检测出你这台电脑CPU性能的释放是否正常。</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/05-cpu-z.png" srcset="/img/loading.gif" lazyload alt="CPU-z图片"></p>
+<h4 id="CPU的命名规则-Intel"><a href="#CPU的命名规则-Intel" class="headerlink" title="CPU的命名规则-Intel"></a>CPU的命名规则-Intel</h4><ul>
+<li>很多同学还认为i9一定比i7强，i3一定就比i5弱这种概念。其实不然i3未必就比i5弱以<code>i3-12100</code>与<code>i5-8400</code>对比为例子在<code>Cinebench R23</code>上的跑分</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/06-i3vsi5.png" srcset="/img/loading.gif" lazyload alt="CPU-z图片"><br>快来对比以下你们手上的CPU比例子中<code>i3-12100</code>强多少<a target="_blank" rel="noopener" href="https://nanoreview.net/en/cpu-list/cinebench-scores">对比网站</a>,当然你们也可以自己下载<a target="_blank" rel="noopener" href="https://apps.microsoft.com/detail/9pgzkjc81q7j?hl=zh-tw&gl=CN">Cinebench R23</a>来测试自己电脑CPU的性能，我推荐你们使用Cinebench来测试性能而不是鲁大师因为我认为鲁大师是款流氓软件对你系统的环境很不友好并且鲁大师算法及其不稳定没有太多的参考意义，所以网友都称它为娱乐大师。</p>
+<ul>
+<li>从跑分可以看出来这款<code>i3-12100</code>的CPU型号不论单核性能还是多核性能都明显优于<code>i5-8400</code>反应出i3未必比i5弱，所以i3-i5-i7-i9其实不是判断性能的唯一标准，要想知道CPU某一款的性能是否要比另一款要好，我们就得来研究CPU的命名规则。</li>
+</ul>
+<h5 id="产品线"><a href="#产品线" class="headerlink" title="产品线"></a>产品线</h5><p>以我的电脑为例子全称为<code>Intel Core i5 processor 12490F</code></p>
+<ul>
+<li>Intel表示的是品牌通常我们直接忽略掉。</li>
+<li>Core 表示的是产品线名字，代表了不同的产品线定位除了Core以外还有像是<code>Celeron（赛扬）</code>、<code>Pentium（奔腾）</code>、<code>Core（酷睿）</code>、<code>Xeon（至强）</code>。</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/07-core.png" srcset="/img/loading.gif" lazyload alt="产品线名"></p>
+<p>在同一时期下他们之间的性能：<code>Celeron（赛扬）</code> &lt; <code>Pentium（奔腾）</code>&lt; <code>Core（酷睿）</code> &lt; <code>Xeon（至强）</code></p>
+<ul>
+<li>其中<code>Core</code>酷睿是消费级当中最为主流的也是最为常见的。</li>
+</ul>
+<hr>
+<h5 id="系列"><a href="#系列" class="headerlink" title="系列"></a>系列</h5><p>到了我们喜闻乐见的i3-i5-i7-i9，它所指的并不是具体的某个产品而是一个系列。</p>
+<ul>
+<li>i3表示低端产品</li>
+<li>i5表示中端</li>
+<li>i7表示高端产品</li>
+<li>i9就是最强的旗舰级产品</li>
+</ul>
+<p> 单纯从i3-i5等这么去看很显然跟我们之前的<a href="#CPU%E7%9A%84%E5%91%BD%E5%90%8D%E8%A7%84%E5%88%99-Intel">对比</a>不符合，当然这个是需要一个前提那么就是在相同的时间维度上才成立，他需要与代数来综合判断整体的性能，那么怎么看呢？</p>
+<ul>
+<li><p>我们可以看到<code>12490F</code> 看到四位数字的前两位<code>12</code>代表着是12代Core（酷睿）当然同一代也衍生出不同的系列例如<code>i7-12700</code>、<code>i9-12900K</code>等等，他们是同一代的情况下那么拿i3-i5-i7-i9来对比就成立。</p>
+</li>
+<li><p>最早的一代的命名<code>i5-750</code>，第二代就是<code>i5-2XXX</code>从第二代开始的第一个数字就代表了第几代，同理第九代的就形如<code>i5-9xxx</code>，到了第十代开始就变成了前两位数字以十三代为例<code>i7-13700K</code>这样以此类推。</p>
+<p><img src="/assets/posts/campus-hardware-guide/08-13700k.png" srcset="/img/loading.gif" lazyload alt="代数"></p>
+</li>
+<li><p>所以同样是i7不同的代数，性能相差的不是一点两点而是十万八千里。</p>
+</li>
+</ul>
+<p> <img src="/assets/posts/campus-hardware-guide/09-i7vs.png" srcset="/img/loading.gif" lazyload alt="i7对比图"></p>
+<hr>
+<h5 id="子型号"><a href="#子型号" class="headerlink" title="子型号"></a>子型号</h5><ul>
+<li><code>i5-12490F</code>十二代数完之后的数字<code>490</code>就是子型号。</li>
+</ul>
+<p>以i5-十二代为例有区分诸多的子型号。</p>
+<p><img src="/assets/posts/campus-hardware-guide/10-i5-12.png" srcset="/img/loading.gif" lazyload alt="i7对比图"></p>
+<p>通常情况下数值越高性能越强，价格也就更贵一些。</p>
+<ul>
+<li>以<code>i5-12400</code>对比<code>i5-12600K</code>为例:</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/11-12400vs12600-k.png" srcset="/img/loading.gif" lazyload alt="对比图"></p>
+<p>相对于<code>12400</code>而言，基础频率以及最大<a target="_blank" rel="noopener" href="https://www.intel.cn/content/www/cn/zh/gaming/resources/turbo-boost.html">睿频</a>（Turbo类似于Intel的自动超频,可以在安全温度和功率限制内，将CPU频率提升）都有所提升，核心数增加了4个，还引入了E核（Efficient-core）和P核（Performance-core）的技术，L2和L3缓存都略有升级。</p>
+<ul>
+<li>当然还有核显上的提升，关于显卡的性能后面会再介绍。</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/12-gpu12400vs12600-k.png" srcset="/img/loading.gif" lazyload alt="对比图"></p>
+<p>以上就是不同子型号所带来的性能差异，但是获得性能是有代价第一点就反应在价格上，其次对于CPU的供电、功耗也会有相应的要求，后续也会介绍到不同定位的主板对于CPU等供电的差别。</p>
+<hr>
+<h5 id="后缀"><a href="#后缀" class="headerlink" title="后缀"></a>后缀</h5><ul>
+<li>像是<code>12600K</code>的<code>K</code>是啥意思，<code>F</code>又是啥意思。</li>
+<li>而后缀在台式机上用的CPU与笔记本上的CPU上有所差别。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th align="center">桌面端</th>
+<th align="center">后缀</th>
+<th align="center">解释</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center"></td>
+<td align="center">无后缀的标准版</td>
+<td align="center">带核显锁倍频</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">K</td>
+<td align="center">解锁倍频，支持超频可以通过与超频主板的配合超频，提升电脑性能</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">F</td>
+<td align="center">无核显，需要搭配独立显卡才能使用，没有带K就表示锁倍频</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">KF</td>
+<td align="center">与上一个相同，无核显，但是解锁倍频可以超频</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">T</td>
+<td align="center">低功耗节能版，但作为代价CPU的性能会打折扣</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">X&#x2F;XE</td>
+<td align="center">最高性能，通常是工作站级别的，价格也是较贵的</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">S</td>
+<td align="center">特别版</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th align="center">移动端</th>
+<th align="center">后缀</th>
+<th align="center">解释</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center"></td>
+<td align="center">H</td>
+<td align="center">标准电压的移动端CPU，一般对比桌面端阉割系数较小</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">U</td>
+<td align="center">低电压，低功耗，性能较低，发热小</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">Y</td>
+<td align="center">比U功耗更低的移动端CPU</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">HK</td>
+<td align="center">标准电压，不锁倍频可以玩超频的移动端CPU</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">P</td>
+<td align="center">针对轻薄型笔记本电脑进行性能优化</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">G1-G7</td>
+<td align="center">显卡级别（采用较新集成显卡技术的处理器）</td>
+</tr>
+</tbody></table>
+<p>除了这些还有更多的后缀详细可以参考<a target="_blank" rel="noopener" href="https://www.intel.cn/content/www/cn/zh/processors/processor-numbers.html">Intel官网的后缀介绍</a>，这里只介绍常见常用的。</p>
+<h5 id="Intel新命名方式-十四代之后"><a href="#Intel新命名方式-十四代之后" class="headerlink" title="Intel新命名方式-十四代之后"></a>Intel新命名方式-十四代之后</h5><ul>
+<li>与上述讲述的命名方式不同的是，Intel从十四代之后更换了它的命名规则，Intel会保留Core酷睿，但i9、i7、i5、i3之类的分类会被Ultra+数字取代，命名会变成酷睿Ultra+数字来区分。其他命名逻辑与之前类似。</li>
+</ul>
+<p>旧命名：<br><img src="/assets/posts/campus-hardware-guide/13-14genoldnamed.png" srcset="/img/loading.gif" lazyload alt="旧命名"></p>
+<p>新命名：<br><img src="/assets/posts/campus-hardware-guide/14-14gennewnamed.png" srcset="/img/loading.gif" lazyload alt="新命名"></p>
+<h5 id="关于CPU命名的拓展学习"><a href="#关于CPU命名的拓展学习" class="headerlink" title="关于CPU命名的拓展学习"></a>关于CPU命名的拓展学习</h5><p><a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV17u4y1979X/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">【硬核科普】CPU是如何命名的，数字更大就一定更好吗</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=829814964&bvid=BV17u4y1979X&cid=1236137266&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+
+<hr>
+<h4 id="CPU的性能指标"><a href="#CPU的性能指标" class="headerlink" title="CPU的性能指标"></a>CPU的性能指标</h4><ul>
+<li><strong>核心数（Cores）</strong>：Intel CPU的核心数从双核到多核不等，高端产品如Core i9系列可达10核以上。核心数越多，处理多任务的能力越强。</li>
+<li></li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/15-cpuz-core1.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li><strong>主频（Clock Speed）</strong>：CPU的主频&#x3D;外频x倍频。CPU的默认运行频率，单位为GHz，越高越性能越强但同时需要更高的电压去推动，一些超频玩家也是超这个来提升CPU的性能</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/16-cpuz-core.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li><p><strong>线程数（Threads）</strong>：线程是CPU执行任务的基本单位。一些CPU支持超线程技术，可以模拟出比核心数更多的线程，提高并行处理能力。<br><img src="/assets/posts/campus-hardware-guide/17-cpuz-xianchen.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+</li>
+<li><p><strong>架构</strong>：越新的架构对<a target="_blank" rel="noopener" href="https://www.cnblogs.com/liujiaxin2018/p/16534744.html">IPC</a>的性能就越好，IPC性能可以理解为这颗CPU最最基础的计算能力，也有例子表示在同频率同核心的情况下架构的优化会直接影响IPC性能。</p>
+</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/18-cpuz-jiagou.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li><strong>缓存（Cache）</strong>：CPU缓存是位于CPU内部的高速存储器，用于存储频繁访问的数据和指令。缓存分为L1、L2和L3级别。级别越低越接近CPU，速度越快，同时成本越高。</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/19-cpuz-cache.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li><p><strong>制程工艺（Process Technology）</strong>：制程工艺是指制造CPU时使用的半导体工艺技术，通常以纳米（nm）为单位。制程工艺越先进，CPU的性能和能效通常越好。</p>
+</li>
+<li><p><strong>TDP（Thermal Design Power）</strong>：TDP是指CPU在最大负载下的热量设计功耗，以瓦特（W）为单位。TDP越低，CPU的发热量越小，散热要求也越低。</p>
+</li>
+<li><h5 id="关于TDP的拓展学习"><a href="#关于TDP的拓展学习" class="headerlink" title="关于TDP的拓展学习"></a>关于TDP的拓展学习</h5><ul>
+<li>【【硬核科普】CPU和显卡的TDP指的是什么？和功耗是什么关系？】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV12L411976B/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV12L411976B/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></li>
+<li><iframe src="//player.bilibili.com/player.html?isOutside=true&aid=438970756&bvid=BV12L411976B&cid=1072646531&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe></li>
+</ul>
+</li>
+</ul>
+<h4 id="CPU的选择和对比–天梯图"><a href="#CPU的选择和对比–天梯图" class="headerlink" title="CPU的选择和对比–天梯图"></a>CPU的选择和对比–天梯图</h4><p>看到这里对CPU的性能介绍有个基本的了解，但是刚开始接触难免会没有什么概念，那么要怎么才能快速的知道CPU性能在哪个档次呢？AMD与Intel同价位下的性能差多少呢？  </p>
+<ul>
+<li>我们可以借助CPU天梯图来快速了解CPU的性能<ul>
+<li><a target="_blank" rel="noopener" href="https://www.mydrivers.com/zhuanti/tianti/cpu/index.html">桌面端CPU天梯图</a> </li>
+<li><a target="_blank" rel="noopener" href="https://www.mydrivers.com/zhuanti/tianti/cpum/index.html">笔记本端CPU天梯图</a></li>
+</ul>
+</li>
+</ul>
+<p>或者你平常打游戏也可以直接上B站搜这款CPU在你玩的游戏里面多少帧率（不玩游戏的同学也可以用主流游戏的帧率来对比性能）。</p>
+<h4 id="市场上充斥着各种各样的CPU买哪一个好呢？-选购建议"><a href="#市场上充斥着各种各样的CPU买哪一个好呢？-选购建议" class="headerlink" title="市场上充斥着各种各样的CPU买哪一个好呢？-选购建议"></a>市场上充斥着各种各样的CPU买哪一个好呢？-选购建议</h4><p>由于电脑市场上的快速换代每次研究都要花费很多时间，为了快速了解到市场的行情我推荐你们可以关注微信公众号<code>电脑吧评测室</code>，<strong>选择装机推荐栏下的月度装机推荐</strong>，与此同时该公众号也有很多很优秀的小推文可以去学习。<strong>后续提到的硬件选购也都适用</strong></p>
+<p><img src="/assets/posts/campus-hardware-guide/20-pc-guide.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li>该公众号会整理各个区间的价格并且会推荐目前性价比高的CPU给你，这样就能少踩坑很多。</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/21-pc-guide-cpu.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li>选购CPU或者其他硬件的时候都离不开以下几点。<ol>
+<li>确定需求：根据自己的需求选择自己合适的CPU，例如说你有游戏、剪辑、修图等就需要比较高性能的CPU。</li>
+<li>确定预算：根据自己的需求选择合适的CPU，性能好的CPU通常也越贵。对于预算不是很足的同学来说可以选择从高销量高口碑的商家购买散片通常会比盒装版CPU便宜很多，但是售后通常都是店家保固。</li>
+<li>兼容性：确保所选的CPU要和主板相互兼容， 包括插槽的类型（LGA 1700、AM4等等）和芯片组，主板后续会再介绍。如果想省时间可以购买板U套餐（CPU主板捆绑销售）。</li>
+<li>功耗和散热：性能强的CPU需要更好的散热器来去推动，后续会再介绍散热对性能的影响。</li>
+</ol>
+</li>
+</ul>
+<h4 id="CPU的组装"><a href="#CPU的组装" class="headerlink" title="CPU的组装"></a>CPU的组装</h4><p>可以先看视频的介绍后续可以带你们实操。</p>
+<h5 id="Intel-CPU安装"><a href="#Intel-CPU安装" class="headerlink" title="Intel CPU安装"></a>Intel CPU安装</h5><p>【【装机教程P3】intel CPU的安装方法】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1Ue4y1T7KD/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV1Ue4y1T7KD/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=648624234&bvid=BV1Ue4y1T7KD&cid=918302942&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+
+<h5 id="AMD-CPU安装"><a href="#AMD-CPU安装" class="headerlink" title="AMD CPU安装"></a>AMD CPU安装</h5><p>【【装机教程P2】AMD CPU的安装方法】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1hg411J7Zv/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV1hg411J7Zv/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=518541177&bvid=BV1hg411J7Zv&cid=918301379&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+<hr>
+<h3 id="内存（RAM）"><a href="#内存（RAM）" class="headerlink" title="内存（RAM）"></a>内存（RAM）</h3><ul>
+<li><p>内存第一个作用是用来暂存处理器（CPU）的运算数据，不管是正在处理，还是将要处理，亦或者是处理完成的数据，都会同时存在于内存里。</p>
+</li>
+<li><p>第二个作用是和固态硬盘、机械硬盘等外部存储器交换数据。内存就好比中转站一样拿来暂时保存这些要用到的数据，因为CPU处理的速度太快，而外存的速度对于CPU来说很慢为了提高工作效率就拿内存来做之间沟通的桥梁。</p>
+</li>
+</ul>
+<p>想要了解内存的性能参数同样我们可以用<a target="_blank" rel="noopener" href="https://www.cpuid.com/softwares/cpu-z.html">CPU-Z</a>中的<strong>内存一栏</strong>来查询。</p>
+<p><img src="/assets/posts/campus-hardware-guide/22-cpu-z.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<p>以及用**SPD（串行存在检测）**一栏用来保存一些厂商内存频率、CL值等等的预设的后面会再介绍。我们可以用这一栏看我们主板上的插槽所对应的内存参数</p>
+<p><img src="/assets/posts/campus-hardware-guide/23-cpu-zspd.gif" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<p>可以看到我这里在插槽2与4查了两根DDR4 8G 3200Mhz的内存，还有两个插槽是空的。由此可以看得出你内存的可用插槽有多少，方便后续升级。</p>
+<h4 id="内存？外存？"><a href="#内存？外存？" class="headerlink" title="内存？外存？"></a>内存？外存？</h4><ul>
+<li><p>相信仍然有很多同学容易混淆这两者，内存指的是随机存储器，断电后会丢失数据，作为CPU与外存沟通之间的桥梁。我们可以简单的用任务管理器去查看内存的简要信息。<br><img src="/assets/posts/campus-hardware-guide/24-task.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+</li>
+<li><p>外存又名存储是真正可以拿来长期保存数据的容器，就是我们常说的固态硬盘、机械硬盘、软盘等等。<br><img src="/assets/posts/campus-hardware-guide/25-image-25.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+</li>
+</ul>
+<h4 id="内存的性能参数"><a href="#内存的性能参数" class="headerlink" title="内存的性能参数"></a>内存的性能参数</h4><p>内存的主要参数有DDR几、容量、频率、接口和内存时序。以我的内存为例<code>DDR4 16G 3200Mhz CL18</code>。</p>
+<h5 id="DDR"><a href="#DDR" class="headerlink" title="DDR"></a>DDR</h5><ul>
+<li>同样我们用的内存也经过了很多次改良迭代，包括DDR、DDR2、DDR3、DDR4和最新的DDR5。每一代DDR内存都提供了更高的频率和更低的功耗，从而提高了计算机的性能。</li>
+</ul>
+<p>那么有什么区别呢？</p>
+<ol>
+<li>每一代内存的缺口处位置都不同（我们常称防呆控孔）<br>  <img src="/assets/posts/campus-hardware-guide/26-ddrvs.jpg" srcset="/img/loading.gif" lazyload alt="图片"></li>
+<li>降低的电压、延迟，提高频率、带宽</li>
+</ol>
+<ul>
+<li>DDR：第一代DDR内存，频率通常在200MHz左右。（已淘汰）<br>DDR2：第二代DDR内存，频率通常在400MHz左右，并引入了更低的电压。（已淘汰）<br>DDR3：第三代DDR内存，频率通常在800MHz以上，并进一步降低了电压。（已淘汰很少见）<br>DDR4：第四代DDR内存，频率通常在1600MHz以上，并继续降低电压。（主流）<br>DDR5：第五代DDR内存，频率通常在3200MHz以上，并引入了新的内存架构和更高的带宽。（未来主流）</li>
+</ul>
+<h6 id="DDR4对比DDR5的拓展学习"><a href="#DDR4对比DDR5的拓展学习" class="headerlink" title="DDR4对比DDR5的拓展学习"></a>DDR4对比DDR5的拓展学习</h6><ul>
+<li>这里我们只对DDR1、2、3代作为了解，主流的DDR4、DDR5才是我们接触最多的。</li>
+</ul>
+<p>【最新的DDR5内存比DDR4强多少？单条真的是双通道吗？【翼王】】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1TS4y1N7ee/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV1TS4y1N7ee/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=683135076&bvid=BV1TS4y1N7ee&cid=574672119&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+<p>【不是贵的才是对的 DDR5 VS DDR4内存超频游戏测试 20款游戏3种分辨率告诉你搭配12代酷睿内存超频能为游戏带来多少提升？】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1Gr4y1i7vN/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV1Gr4y1i7vN/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=765692442&bvid=BV1Gr4y1i7vN&cid=484686310&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+<hr>
+<h5 id="容量"><a href="#容量" class="headerlink" title="容量"></a>容量</h5><p>顾名思义越大越好，当然也就越贵，内存的大小会直接影响系统的整体性能，对于计算机的专业的同学来说使用<code>windows 11</code>的操作系统，考虑到后续你们要玩虚拟机、要修图、要剪辑什么的，我会推荐你们买16G以上的内存（8Gx2组双通道或以上）。</p>
+<ul>
+<li>可以用<code>CPU-Z的SPD</code>来查询你电脑有几个插槽。</li>
+<li>在CMD下查询主板最大内存支持，具体操作如下：<ol>
+<li>在电脑Win+R键呼出运行，输入<code>cmd</code>回车；<br><img src="/assets/posts/campus-hardware-guide/27-cmd.png" srcset="/img/loading.gif" lazyload alt="图片"></li>
+<li>敲入<code>wmic memphysical get maxcapacity</code> 得到的是以KB为单位<br> <img src="/assets/posts/campus-hardware-guide/28-image-28.gif" srcset="/img/loading.gif" lazyload alt="图片"></li>
+<li>例如我这里的是134217728KB把它转换成GB就是134217728&#x2F;1024得到MB再&#x2F;1024得到128GB，那就是说我电脑主板支持的最大容量是128GB。</li>
+</ol>
+</li>
+</ul>
+<h5 id="通道数"><a href="#通道数" class="headerlink" title="通道数"></a>通道数</h5><ul>
+<li>单条32G是不是一定比16G（8Gx2）快？，如果是相同频率，和延迟的情况下，论容量而言32G可以同时放入更多的需要被加载的数据到内存。但是单通道（64bit）和双通道（128~256bit），双通道可以完整的让CPU的发挥出它该有的性能，理论上是有2~4倍的性能提升，所以我更推荐你们组双通道，容量够用就好了。</li>
+</ul>
+<h6 id="通道数的拓展学习"><a href="#通道数的拓展学习" class="headerlink" title="通道数的拓展学习"></a>通道数的拓展学习</h6><p>【【硬核科普】为什么买内存推荐买8GX2而不是16GX1？详解内存双通道工作原理与作用】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1UJ411B7mD/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV1UJ411B7mD/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=77644266&bvid=BV1UJ411B7mD&cid=132824884&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+<h6 id="怎么看自己是不是双通道？"><a href="#怎么看自己是不是双通道？" class="headerlink" title="怎么看自己是不是双通道？"></a>怎么看自己是不是双通道？</h6><ul>
+<li>我们可以用<code>CPU-Z</code>内存栏查看，例如我的电脑就是跑在2x64bit&#x3D;128bit的双通道下，单通道就显示1x64bit或者直接就是64bit。<br><img src="/assets/posts/campus-hardware-guide/29-cpu-z.png" srcset="/img/loading.gif" lazyload alt="图片"></li>
+</ul>
+<h6 id="主板上那么多插槽怎么插才能组双通道呢？"><a href="#主板上那么多插槽怎么插才能组双通道呢？" class="headerlink" title="主板上那么多插槽怎么插才能组双通道呢？"></a>主板上那么多插槽怎么插才能组双通道呢？</h6><p><img src="/assets/posts/campus-hardware-guide/30-image-30.jpg" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li>要插双通道就得要准备好两条最好是同型号同参数的内存，不同的参数可能会出问题。</li>
+<li>如果要插双通道，通常都是插1-2插槽或者3-4插槽这样插。</li>
+</ul>
+<p><strong>需要注意的是</strong>：</p>
+<ol>
+<li>那我插满4个不就4通道，速度飞起？当然不是我们普通家用机最大只支持双通道而四通道在工作站级别才有，工作站主板通常有八个内存插槽四个通道数，PCI总线也更多等等，当然价格也更贵。</li>
+<li>不同主板的最推荐的插法不一，请按照主板的说明来插是最佳的。例如以下图片的主板。</li>
+</ol>
+<p><img src="/assets/posts/campus-hardware-guide/31-image-31.jpg" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<ul>
+<li><p>关于安装双通道的拓展学习<br>【【硬核科普】为什么装机内存条推荐安装到第24槽而不是13槽？为什么ITX主板超频内存更容易？】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV19A411a7sC/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV19A411a7sC/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=329013033&bvid=BV19A411a7sC&cid=217206371&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe></li>
+</ul>
+<hr>
+<h5 id="内存频率"><a href="#内存频率" class="headerlink" title="内存频率"></a>内存频率</h5><ul>
+<li>内存频率是指内存模块的工作频率，通常以MHz（兆赫兹）为单位。内存频率越高，数据传输速率越快，从而提高计算机的运行速度。内存频率通常与CPU和主板兼容，选择合适的内存频率可以确保系统的稳定运行。</li>
+</ul>
+<h5 id="JEDEC频率与XMP"><a href="#JEDEC频率与XMP" class="headerlink" title="JEDEC频率与XMP"></a>JEDEC频率与XMP</h5><p><img src="/assets/posts/campus-hardware-guide/32-jedec.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<p>像是非JEDEC标准频率的内存都是厂商超频的内存需要在BIOS里面开启XMP才可以达到厂商所标称的内存频率。<br>需要注意的是需要主板支持XMP内存超频的功能。</p>
+<ul>
+<li>XMP的拓展学习<br>【【硬核科普】高频内存为什么一定要打开XMP？详解内存条的SPD与XMP】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1r54y1r7Tf/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV1r54y1r7Tf/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></li>
+</ul>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=842674996&bvid=BV1r54y1r7Tf&cid=252473424&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  
+
+<h6 id="如何开启XMP？-初识BIOS"><a href="#如何开启XMP？-初识BIOS" class="headerlink" title="如何开启XMP？-初识BIOS"></a>如何开启XMP？-初识BIOS</h6><ul>
+<li>开启XMP通常需要进入BIOS设置，找到内存设置选项，然后选择XMP或Extreme Memory Profile选项，并选择相应的配置文件。不同的主板和BIOS版本可能有不同的设置方式，建议参考主板说明书或官方网站的说明。</li>
+</ul>
+<ol>
+<li>进入BIOS：重启计算机，在启动过程中按下BIOS设置键（通常是DEL、F2或F10键）。<br>找到内存设置选项 ：在BIOS设置中找到内存设置选项，通常位于“Advanced”或“Chipset”菜单下。</li>
+<li>选择XMP或Extreme Memory Profile选项 ：在内存设置选项中，找到XMP或Extreme Memory Profile选项，并选择相应的配置文件。<br>保存设置并退出BIOS：保存设置并退出BIOS，计算机将自动应用XMP配置。</li>
+</ol>
+<h6 id="BIOS的拓展学习-重要！"><a href="#BIOS的拓展学习-重要！" class="headerlink" title="BIOS的拓展学习-重要！"></a>BIOS的拓展学习-重要！</h6><p>【学习重灌&#x2F;超频之前 先来认识BIOS吧! UEFI 又是什么? | 聊电Jing】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV11W411m7gS/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV11W411m7gS/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=32870815&bvid=BV11W411m7gS&cid=57521927&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+
+<p>【97%使用者可能会用到的6个BIOS功能! 华硕 微星 技嘉 BIOS 使用全指南! | 聊电Jing】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1jb411A76B/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV1jb411A76B/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=35364008&bvid=BV1jb411A76B&cid=61985069&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+<p>影片第15分钟会介绍XMP怎么开启建议全看完。</p>
+<h5 id="延迟-CL值"><a href="#延迟-CL值" class="headerlink" title="延迟(CL值)"></a>延迟(CL值)</h5><ul>
+<li>CL（CAS Latency，列地址选通延迟）是内存时序中的一个重要参数，它表示内存模块在接收到列地址后，需要等待多少个时钟周期才能开始读取数据。CL值越低，内存的访问速度越快，从而提高计算机的性能。</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/33-cl.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<h5 id="CL值与频率的联系"><a href="#CL值与频率的联系" class="headerlink" title="CL值与频率的联系"></a>CL值与频率的联系</h5><ul>
+<li>若有两个内存，要怎么知道这两者哪个性能更好呢？</li>
+</ul>
+<ol>
+<li>DDR4 8G 3200Mhz CL16</li>
+<li>DDR4 8G 3600Mhz CL17</li>
+</ol>
+<p>我们可以引入计算真实延迟的公式：</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo>真实延迟时间</mo><mo stretchy="false">(</mo><mi>n</mi><mi>s</mi><mo stretchy="false">)</mo><mo>&#x3D;</mo><mi>C</mi><mi>L</mi><mo>值</mo><mrow><mo>&#x2F;</mo></mrow><mo>频率</mo><mo>∗</mo><mn>2000</mn></math></p>
+<p><code>DDR4 8G 3200Mhz CL16</code>套入上面公式，我们计算出真实延迟是10ns。<br>而<code>DDR4 8G 3600Mhz CL17</code>计算出来的真实延迟是9.4ns。<br>由此得出延迟低的<code>DDR4 8G 3600Mhz CL17</code>性能是要优于<code>DDR4 8G 3200Mhz CL16</code>的。<br>大家可以上jd或者淘宝多练习计算。</p>
+<ul>
+<li>其他更多关于内存延迟的参数可以自行去研究。</li>
+</ul>
+<p>【超频内存前必看! 频率与时序的关系? 原来可以用公式计算!】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1Wt411s7Zt/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV1Wt411s7Zt/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=40256684&bvid=BV1Wt411s7Zt&cid=70703127&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+
+<h5 id="内存-选购建议"><a href="#内存-选购建议" class="headerlink" title="内存-选购建议"></a>内存-选购建议</h5><ul>
+<li>一样都是可以看<a href="#%E5%B8%82%E5%9C%BA%E4%B8%8A%E5%85%85%E6%96%A5%E7%9D%80%E5%90%84%E7%A7%8D%E5%90%84%E6%A0%B7%E7%9A%84CPU%E4%B9%B0%E5%93%AA%E4%B8%80%E4%B8%AA%E5%A5%BD%E5%91%A2%EF%BC%9F-%E9%80%89%E8%B4%AD%E5%BB%BA%E8%AE%AE">电脑吧公众号</a>来去选购</li>
+</ul>
+<p><img src="/assets/posts/campus-hardware-guide/34-pc-guide.png" srcset="/img/loading.gif" lazyload alt="图片"></p>
+<p>确定需求 ：根据需求选择合适的内存容量和频率。计算机专业的同学推荐选到16G以上，频率在兼容性和预算综合考虑最佳即可。<br>兼容性 ：确保所选内存与主板兼容，包括内存类型和插槽类型。<br><strong>需要注意的是</strong>：如果买高频内存请确保你的主板支持XMP功能且与CPU等级挂钩。可以上主板官网去查询，例如<a target="_blank" rel="noopener" href="https://tw.msi.com/Motherboard/MAG-B460-TOMAHAWK/Specification">MAG B460 TOMAHAWK</a>。<br><img src="/assets/posts/campus-hardware-guide/35-b460.png" srcset="/img/loading.gif" lazyload alt="图片"><br>若我用I7&#x2F;I9级别的那我XMP最高可以开到2933Mhz，同理我用i5以下的就最高只能到2666Mhz。</p>
+<h5 id="内存条的安装"><a href="#内存条的安装" class="headerlink" title="内存条的安装"></a>内存条的安装</h5><p>【【装机教程P4】内存条的安装方法】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1fD4y1h7aK/?share_source=copy_web&vd_source=141efb301e87945ebfb614f57c347f88">https://www.bilibili.com/video/BV1fD4y1h7aK/?share_source=copy_web&amp;vd_source=141efb301e87945ebfb614f57c347f88</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=733545707&bvid=BV1fD4y1h7aK&cid=918305407&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/campus/" class="category-chain-item">campus</a>
+  
+  
+    <span>></span>
+    
+  <a href="/categories/campus/hardware/" class="category-chain-item">hardware</a>
+  
+  
+
+  
+
+      </span>
+    
+  
+</span>
+
+    </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/Hardware/" class="print-no-link">#Hardware</a>
+      
+        <a href="/tags/CPU/" class="print-no-link">#CPU</a>
+      
+        <a href="/tags/Memory/" class="print-no-link">#Memory</a>
+      
+        <a href="/tags/BIOS/" class="print-no-link">#BIOS</a>
+      
+        <a href="/tags/PC-Repair/" class="print-no-link">#PC-Repair</a>
+      
+        <a href="/tags/Campus/" class="print-no-link">#Campus</a>
+      
+    </div>
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>白云学院维修部指南：硬件性能基础</div>
+      <div>https://blog.nyc1.xyz/2024/10/02/维修部指南-第一章/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>NgaiYeanCoi</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2024年10月2日</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>更新于</div>
+          <div>2026年6月27日</div>
+        </div>
+      
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-cc-by"></i>
+                  </span>
+                </a>
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="SA - 相同方式共享">
+                    <i class="iconfont icon-cc-sa"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                      <a href="/2024/10/07/%E7%99%BD%E4%BA%91%E5%AD%A6%E9%99%A2-%E5%85%B3%E4%BA%8E%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7%E5%AD%A6%E6%A0%A1edu%E9%82%AE%E7%AE%B1/" title="白云学院 EDU 邮箱与学生权益申请记录">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">白云学院 EDU 邮箱与学生权益申请记录</span>
+                        <span class="visible-mobile">上一篇</span>
+                      </a>
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/2024/04/21/AI%E4%B8%8E%E5%8C%BA%E5%9D%97%E9%93%BE%E6%9C%9F%E4%B8%AD%E6%8C%87%E5%8D%97/" title="AI 与区块链选修期中指南">
+                        <span class="hidden-mobile">AI 与区块链选修期中指南</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+      <div class="footer-brand">NgaiYeanCoi</div>
+<div class="footer-links">
+  <a href="/about/">关于</a>
+  <span>·</span>
+  <a href="/archives/">归档</a>
+  <span>·</span>
+  <a href="/tags/">标签</a>
+  <span>·</span>
+  <a href="/atom.xml">RSS</a>
+  <span>·</span>
+  <a href="https://github.com/NgaiYeanCoi" target="_blank" rel="nofollow noopener">GitHub</a>
+</div>
+<div class="footer-meta">© <span id="footer-year">2026</span> NgaiYeanCoi. Built with <a href="https://hexo.io" target="_blank" rel="nofollow noopener">Hexo</a> and <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener">Fluid</a>.</div>
+<script>
+  document.getElementById("footer-year").textContent = new Date().getFullYear();
+</script>
+
+    </div>
+  
+  
+    <div class="statistics">
+  
+  
+
+  
+    
+      <span id="busuanzi_container_site_pv" style="display: none">
+        总访问量 
+        <span id="busuanzi_value_site_pv"></span>
+         次
+      </span>
+    
+    
+      <span id="busuanzi_container_site_uv" style="display: none">
+        总访客数 
+        <span id="busuanzi_value_site_uv"></span>
+         人
+      </span>
+    
+    
+
+  
+
+</div>
+
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  var relativeDate = function() {
+    var updatedTime = document.getElementById('updated-time');
+    if (updatedTime) {
+      var text = updatedTime.textContent;
+      var reg = /\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})/;
+      var matchs = text.match(reg);
+      if (matchs) {
+        var relativeTime = moment(matchs[0]).fromNow();
+        updatedTime.textContent = text.replace(reg, relativeTime);
+      }
+      updatedTime.style.display = '';
+    }
+  };
+  Fluid.utils.createScript('https://lib.baomitu.com/moment.js/2.29.4/moment.min.js', function() {
+    if (!'zh-cn'.startsWith('en')) {
+      Fluid.utils.createScript('https://lib.baomitu.com/moment.js/2.29.4/locale/zh-cn.min.js', function() {
+        relativeDate();
+      });
+    } else {
+      relativeDate();
+    }
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    function isExpandAllEnabled() {
+      return CONFIG.toc && CONFIG.toc.expand_all === true;
+    }
+    function expandAllToc() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .tocbot-is-collapsed').removeClass('tocbot-is-collapsed');
+    }
+    function updateTocToggle($li, $childList) {
+      var $toggle = $li.children('.toc-toggle');
+      if ($toggle.length === 0) { return; }
+      var collapsed = $childList.hasClass('tocbot-is-collapsed');
+      $toggle
+        .toggleClass('toc-toggle-collapsed', collapsed)
+        .toggleClass('toc-toggle-expanded', !collapsed);
+    }
+    function bindTocToggle() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .toc-list-item').each(function() {
+        var $li = jQuery(this);
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) {
+          if ($li.children('.toc-toggle').length === 0) {
+            $li.prepend('<span class="toc-toggle toc-toggle-placeholder" aria-hidden="true">›</span>');
+          }
+          return;
+        }
+
+        if ($li.children('.toc-toggle').length === 0) {
+          $li.prepend('<span class="toc-toggle toc-toggle-expanded" aria-hidden="true">›</span>');
+        }
+        updateTocToggle($li, $childList);
+      });
+      jQuery('#toc-body').off('click.tocToggle').on('click.tocToggle', '.toc-toggle', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var $li = jQuery(this).parent('.toc-list-item');
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) { return; }
+        $childList.toggleClass('tocbot-is-collapsed');
+        updateTocToggle($li, $childList);
+      });
+      if (!window.__tocToggleObserver) {
+        window.__tocToggleObserver = new MutationObserver(function(mutations) {
+          mutations.forEach(function(mutation) {
+            if (mutation.type !== 'attributes' || mutation.attributeName !== 'class') { return; }
+            var $list = jQuery(mutation.target);
+            var $li = $list.parent('.toc-list-item');
+            if ($li.length === 0) { return; }
+            updateTocToggle($li, $list);
+          });
+        });
+        jQuery('#toc-body ol').each(function() {
+          window.__tocToggleObserver.observe(this, { attributes: true });
+        });
+      }
+    }
+    var tocConfig = Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc);
+    if (isExpandAllEnabled()) {
+      tocConfig.collapseDepth = 6;
+    }
+    window.tocbot.init(tocConfig);
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+    expandAllToc();
+    bindTocToggle();
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+        expandAllToc();
+        bindTocToggle();
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  <script defer src="/js/openkounter.js" ></script>
+
+  <script  src="/js/local-search.js" ></script>
+
+  <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>

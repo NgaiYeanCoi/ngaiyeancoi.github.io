@@ -1,0 +1,1439 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/data/image/apple-touch-icon.png">
+  <link rel="icon" href="/data/image/favicon.ico">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#333333">
+  <meta name="author" content="NgaiYeanCoi">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="整理 Markdown 常用语法，作为写作和文档维护的基础速查。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Markdown 使用教程">
+<meta property="og:url" content="https://blog.nyc1.xyz/2023/11/04/MarkDown%E7%9A%84%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/index.html">
+<meta property="og:site_name" content="NgaiYeanCoi&#39;s blog">
+<meta property="og:description" content="整理 Markdown 常用语法，作为写作和文档维护的基础速查。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/59606047?s=400&u=155fe46660bc002266cbcba0719bdda83d79edb4&v=4">
+<meta property="og:image" content="https://blog.nyc1.xyz/data/image/icon.jpg">
+<meta property="og:image" content="https://blog.nyc1.xyz/data/image/icon.jpg">
+<meta property="article:published_time" content="2023-11-04T10:00:23.000Z">
+<meta property="article:modified_time" content="2026-06-27T10:51:15.641Z">
+<meta property="article:author" content="NgaiYeanCoi">
+<meta property="article:tag" content="Docs">
+<meta property="article:tag" content="Markdown">
+<meta property="article:tag" content="Writing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://avatars.githubusercontent.com/u/59606047?s=400&u=155fe46660bc002266cbcba0719bdda83d79edb4&v=4">
+  
+  
+    <meta name="referrer" content="no-referrer-when-downgrade">
+  
+  
+  <title>Markdown 使用教程 - NgaiYeanCoi&#39;s blog</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="/css/minimal.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"blog.nyc1.xyz","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":30,"cursorChar":"_","loop":false,"scope":["home"]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+    
+  
+
+
+
+
+  
+<meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/atom.xml" title="NgaiYeanCoi's blog" type="application/atom+xml">
+</head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>NgaiYeanCoi&#39;s blog</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/" target="_self">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/links/" target="_self">
+                <i class="iconfont icon-link-fill"></i>
+                <span>友链</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>分类</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/tags/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-tags-fill"></i>
+                  <span>标签</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/links/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-link-fill"></i>
+                  <span>友链</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner"
+     style="background: url('/data/image/bg.jpg') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle">Markdown 使用教程</span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-author" aria-hidden="true"></i>
+        NgaiYeanCoi
+      </span>
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2023-11-04 18:00" pubdate>
+          2023年11月4日 晚上
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          5.5k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          46 分钟
+        
+      </span>
+    
+
+    
+    
+      
+        <span id="busuanzi_container_page_pv" style="display: none">
+          <i class="iconfont icon-eye" aria-hidden="true"></i>
+          <span id="busuanzi_value_page_pv"></span> 次
+        </span>
+        
+
+      
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">Markdown 使用教程</h1>
+            
+              <p id="updated-time" class="note note-info" style="display: none">
+                
+                  
+                    本文最后更新于 2026-06-27T18:51:15+08:00
+                  
+                  
+
+                
+              </p>
+            
+            
+              <div class="markdown-body">
+                
+                <h1 id="学习Markdown-by-NgaiYeanCoi-2023-8-29更新"><a href="#学习Markdown-by-NgaiYeanCoi-2023-8-29更新" class="headerlink" title="学习Markdown by NgaiYeanCoi 2023.8.29更新"></a>学习Markdown by NgaiYeanCoi 2023.8.29更新</h1><hr>
+<p>此篇是由NgaiYeanCoi整理编写出的Markdown教程，如有错误的请指出。<br>Stayrabbit &amp; NgaiYeanCoi是同一人。<br>全篇建议配合源代码一起阅读<br><a target="_blank" rel="noopener" href="https://github.com/NgaiYeanCoi/NYC-Notes/blob/master/%E7%BC%96%E7%A8%8B%E7%B1%BB/Markdown/%E5%AD%A6%E4%B9%A0Markdown%E7%AC%94%E8%AE%B0.md?plain=1">点我查看源码</a>  </p>
+<h2 id="一、前言"><a href="#一、前言" class="headerlink" title="一、前言"></a>一、前言</h2><h3 id="1-1-关于Markdown"><a href="#1-1-关于Markdown" class="headerlink" title="1.1 关于Markdown"></a>1.1 关于Markdown</h3><ul>
+<li><p>Markdown是一种轻量标记语言,它可以让人们更容易读懂纯文本的文档说明</p>
+</li>
+<li><p>Markdown编写的文档可以导出为HTML、World、图像、PDF 等多种格式的文档</p>
+</li>
+<li><p>Markdown文档的后缀<code>.md</code> <code>.markdown</code></p>
+</li>
+</ul>
+<h3 id="1-2-Markdown的应用"><a href="#1-2-Markdown的应用" class="headerlink" title="1.2 Markdown的应用"></a>1.2 Markdown的应用</h3><ul>
+<li><p>Markdown可以用来写笔记、电子书</p>
+</li>
+<li><p>目前很多网站都广泛使用Markdown来撰写帮助文档或者是用于论坛，例如：GitHub、简书等</p>
+</li>
+</ul>
+<h3 id="1-3-Markdown的编辑器"><a href="#1-3-Markdown的编辑器" class="headerlink" title="1.3 Markdown的编辑器"></a>1.3 Markdown的编辑器</h3><ul>
+<li><p>Markdown存在有多种多样的编辑器，并没有哪种编辑器更好的说法，只有适合自己的编辑器。</p>
+</li>
+<li><p>常见的Markdown编辑器有<strong>Visual Studio Code</strong>、<strong>Typora</strong>、<strong>Obsidian</strong>等</p>
+</li>
+</ul>
+<h2 id="二、Markdown的语法"><a href="#二、Markdown的语法" class="headerlink" title="二、Markdown的语法"></a>二、Markdown的语法</h2><ul>
+<li><p>Markdown 有着非常简洁的语法，不过由于它的自由性，Markdown 也产生了许多变体，如 GitHub Flavored Markdown (GFM) 和 Pandoc 。</p>
+</li>
+<li><p>其他的暂且不讨论，先来看看Markdown 通用的基础语法。</p>
+</li>
+<li><p>以下的语法基于 <strong>VS Code</strong> 与 <strong>Markdown Preview Enhanced 插件</strong></p>
+</li>
+</ul>
+<!--more-->
+
+<h3 id="2-1-标题的写法"><a href="#2-1-标题的写法" class="headerlink" title="2.1 标题的写法"></a>2.1 标题的写法</h3><ul>
+<li>标题的写法可以用”#”来表示标题的大小</li>
+</ul>
+<blockquote>
+<p># 一级标题<br>## 二级标题<br>### 三级标题<br>#### 四级标题<br>##### 五级标题<br>###### 六级标题  </p>
+</blockquote>
+<p>例如一级标题：</p>
+<blockquote>
+<p>#&nbsp;要输入的文本  </p>
+</blockquote>
+<hr>
+<h3 id="2-2-段落"><a href="#2-2-段落" class="headerlink" title="2.2 段落"></a>2.2 段落</h3><ul>
+<li>Markdown段落没有特殊的格式段落跟段落之间要隔开一行，<strong>段落的换行是使用两个以上空格加上回车</strong>。</li>
+</ul>
+<blockquote>
+<p>段落一&amp;nbsp;&amp;nbsp;<br>段落二  </p>
+</blockquote>
+<p>示例：  </p>
+<p>段落一<br>段落二</p>
+<p>P.S. 结合源代码来看</p>
+<hr>
+<h3 id="2-3-分割线"><a href="#2-3-分割线" class="headerlink" title="2.3 分割线"></a>2.3 分割线</h3><ul>
+<li>分割线的写法可以用三条横线 <code>-</code>、星号 <code>*</code>、下划线 <code>_</code> 或者三条以上，<strong>行内不能有其他东西</strong>。</li>
+</ul>
+<blockquote>
+<p>-–<br>***<br>___<br>-—-<br>*****  </p>
+</blockquote>
+<p>示例：</p>
+<hr>
+<ul>
+<li>你也可以在星号或是横线中间插入空格。</li>
+</ul>
+<blockquote>
+<p>* * *<br>- - -<br>_ _ _</p>
+</blockquote>
+<hr>
+<h3 id="2-4-字体格式"><a href="#2-4-字体格式" class="headerlink" title="2.4 字体格式"></a>2.4 字体格式</h3><ul>
+<li>Markdown在使用的时候，我们需要<strong>加粗</strong>、<em>斜体</em>、<em><strong>粗斜体</strong></em> 来让笔记更加的醒目跟美观。</li>
+</ul>
+<h4 id="2-4-1-Markdown常用下面这几种字体"><a href="#2-4-1-Markdown常用下面这几种字体" class="headerlink" title="2.4.1 Markdown常用下面这几种字体"></a>2.4.1 Markdown常用下面这几种字体</h4><ul>
+<li>加粗文本  <blockquote>
+<p>**文字**</p>
+</blockquote>
+</li>
+</ul>
+<p>示例：<strong>文字</strong></p>
+<ul>
+<li>斜体文本<blockquote>
+<p>*文字*</p>
+</blockquote>
+</li>
+</ul>
+<p>示例：<em>文字</em></p>
+<ul>
+<li>粗斜体文本 <blockquote>
+<p>***文字***</p>
+</blockquote>
+</li>
+</ul>
+<p>示例：<em><strong>文字</strong></em></p>
+<h4 id="2-4-2-其他的字体"><a href="#2-4-2-其他的字体" class="headerlink" title="2.4.2 其他的字体"></a>2.4.2 其他的字体</h4><p>Markdown在使用的时候还会使用到 <del>删除线</del>、<u>下划线</u> 、脚注的情况。</p>
+<ul>
+<li>删除线文本  <blockquote>
+<p>~~文字~~</p>
+</blockquote>
+</li>
+</ul>
+<p>示例：<del>文字</del></p>
+<ul>
+<li>下划线文本  <blockquote>
+<p>&lt;u&gt;文字&lt;&#x2F;u&gt;</p>
+</blockquote>
+</li>
+</ul>
+<p>示例：<u>文字</u></p>
+<ul>
+<li>脚注文本</li>
+</ul>
+<p>首先创建脚注 </p>
+<blockquote>
+<p>[^定义脚注文本]  </p>
+</blockquote>
+<p>后面再创建跟前面创建的脚注补充说明的文字</p>
+<blockquote>
+<p>[^定义脚注文本]:（补充文字）。</p>
+</blockquote>
+<p>示例：<a href="%EF%BC%88%602.4.2%60%E8%84%9A%E6%B3%A8%E7%9A%84%E7%A4%BA%E4%BE%8B%EF%BC%89">^stayrabbit</a>  </p>
+<p>P.S. 结合源代码来看</p>
+<hr>
+<h3 id="2-5-列表格式"><a href="#2-5-列表格式" class="headerlink" title="2.5 列表格式"></a>2.5 列表格式</h3><ul>
+<li>Markdown 支持有序列表和无序列表列表，是记笔记时非常基本的元素。</li>
+</ul>
+<h4 id="2-5-1-无序列表"><a href="#2-5-1-无序列表" class="headerlink" title="2.5.1 无序列表"></a>2.5.1 无序列表</h4><ul>
+<li>无序列表使用星号<code>*</code>、加号<code>+</code>或是减号<code>-</code>作为列表标记，这些标记后面要添加一个空格，然后再填写内容。</li>
+</ul>
+<blockquote>
+<p>* 第一项<br>* 第二项<br>* 第三项  </p>
+</blockquote>
+<blockquote>
+<p>+ 第一项<br>+ 第二项<br>+ 第三项  </p>
+</blockquote>
+<blockquote>
+<p>- 第一项<br>- 第二项<br>- 第三项  </p>
+</blockquote>
+<p>示例：</p>
+<ul>
+<li>第一项</li>
+<li>第二项</li>
+<li>第三项</li>
+</ul>
+<h4 id="2-5-2-嵌套无序列表"><a href="#2-5-2-嵌套无序列表" class="headerlink" title="2.5.2 嵌套无序列表"></a>2.5.2 嵌套无序列表</h4><ul>
+<li>嵌套无序列表，嵌套列表需要再子列表选项中前面多加两个空格或者四个然后再填写内容。</li>
+</ul>
+<blockquote>
+<p>*第一项<br>&nbsp;&nbsp;*嵌套第一项<br>&nbsp;&nbsp;*嵌套第二项<br>&nbsp;&nbsp;*嵌套第三项<br>*第二项<br>&nbsp;&nbsp;*嵌套第一项<br>&nbsp;&nbsp;*嵌套第二项<br>&nbsp;&nbsp;*嵌套第三项</p>
+</blockquote>
+<p>示例：</p>
+<ul>
+<li>第一项<ul>
+<li>嵌套第一项</li>
+<li>嵌套第二项</li>
+<li>嵌套第三项</li>
+</ul>
+</li>
+<li>第二项<ul>
+<li>嵌套第一项</li>
+<li>嵌套第二项</li>
+<li>嵌套第三项</li>
+</ul>
+</li>
+</ul>
+<h4 id="2-5-3-有序列表"><a href="#2-5-3-有序列表" class="headerlink" title="2.5.3 有序列表"></a>2.5.3 有序列表</h4><ul>
+<li>有序列表使用数字并加上<code>.</code> 号加上空格输入内容来表示。</li>
+</ul>
+<blockquote>
+<ol>
+<li>第一项  </li>
+<li>第二项  </li>
+<li>第三项</li>
+</ol>
+</blockquote>
+<p>P.S. <code>“.”</code>后面有空格</p>
+<p>示例：</p>
+<ol>
+<li>第一项  </li>
+<li>第二项</li>
+<li>第三项</li>
+</ol>
+<h4 id="2-5-4-嵌套有序列表"><a href="#2-5-4-嵌套有序列表" class="headerlink" title="2.5.4 嵌套有序列表"></a>2.5.4 嵌套有序列表</h4><ul>
+<li>嵌套有序列表与<a href="#252-%E5%B5%8C%E5%A5%97%E6%97%A0%E5%BA%8F%E5%88%97%E8%A1%A8">2.5.2</a>方法类似，嵌套列表需要再子列表选项中前面多加两个空格或者四个然后再填写内容。</li>
+</ul>
+<blockquote>
+<ol>
+<li>第一项<br>&nbsp;&nbsp;1. 嵌套第一项<br>&nbsp;&nbsp;2. 嵌套第二项<br>&nbsp;&nbsp;3. 嵌套第三项  </li>
+<li>第二项<br>&nbsp;&nbsp;1. 嵌套第一项<br>&nbsp;&nbsp;2. 嵌套第二项<br>&nbsp;&nbsp;3. 嵌套第三项</li>
+</ol>
+</blockquote>
+<p>示例:</p>
+<ol>
+<li>有序列表 1<ol>
+<li>嵌套有序列表第一项</li>
+<li>嵌套有序列表第二项</li>
+</ol>
+</li>
+<li>有序列表 2<ol>
+<li>嵌套有序列表第一项</li>
+<li>嵌套有序列表第二项</li>
+</ol>
+</li>
+</ol>
+<h4 id="2-5-5-Markdown-Preview-Enhanced-拓展"><a href="#2-5-5-Markdown-Preview-Enhanced-拓展" class="headerlink" title="2.5.5 Markdown Preview Enhanced 拓展"></a>2.5.5 Markdown Preview Enhanced 拓展</h4><ul>
+<li>任务列表待办事项，基于Markdown Preview Enhanced插件的拓展任务列表</li>
+</ul>
+<blockquote>
+<p>* [ &nbsp;] 1. 未完成事情<br>* [ &nbsp;] 2. 未完成事情<br>* [X] 3. 已完成的事情</p>
+</blockquote>
+<p>示例:</p>
+<ul>
+<li><input disabled="" type="checkbox"> <ol>
+<li>未完成事情</li>
+</ol>
+</li>
+<li><input disabled="" type="checkbox"> <ol start="2">
+<li>未完成的事情</li>
+</ol>
+</li>
+<li><input checked="" disabled="" type="checkbox"> 3.已完成的事情</li>
+</ul>
+<hr>
+<h3 id="2-6-区块引用"><a href="#2-6-区块引用" class="headerlink" title="2.6 区块引用"></a>2.6 区块引用</h3><ul>
+<li>Markdown 区块引用是在段落开头使用 <code>&gt;</code>符号 ，然后后面紧跟一个空格符号。</li>
+</ul>
+<blockquote>
+<p>&gt;&nbsp;引用文本test</p>
+</blockquote>
+<p>示例：</p>
+<blockquote>
+<p>Stayrabbit:Hello World！</p>
+</blockquote>
+<h4 id="2-6-1-区块的嵌套"><a href="#2-6-1-区块的嵌套" class="headerlink" title="2.6.1 区块的嵌套"></a>2.6.1 区块的嵌套</h4><ul>
+<li>区块跟列表一样是可以嵌套的，一个 <code>&gt;</code> 符号是最外层，两个 <code>&gt;</code> 符号是第一层嵌套，以此类推。</li>
+</ul>
+<blockquote>
+<p>&gt;&nbsp;第外层<br>&gt;&gt;&nbsp;第一层嵌套<br>&gt;&gt;&gt;&nbsp;第二层嵌套<br>&gt;&gt;&gt;&gt;&nbsp;第三层嵌套</p>
+</blockquote>
+<p>示例:</p>
+<blockquote>
+<p>最外层</p>
+<blockquote>
+<p>第一层嵌套</p>
+<blockquote>
+<p>第二层嵌套  </p>
+<blockquote>
+<p>第三层嵌套</p>
+</blockquote>
+</blockquote>
+</blockquote>
+</blockquote>
+<h4 id="2-6-2-区块中使用列表"><a href="#2-6-2-区块中使用列表" class="headerlink" title="2.6.2 区块中使用列表"></a>2.6.2 区块中使用列表</h4><ul>
+<li>在区块中是可以使用列表的列表的规则请参照<a href="#25-%E5%88%97%E8%A1%A8%E6%A0%BC%E5%BC%8F">2.5</a>的格式。</li>
+</ul>
+<blockquote>
+<p>&gt;区块中使用列表<br>* 无序第一项<br>* 无序第二项<br>1. 有序第一项<br>2. 有序第二项</p>
+</blockquote>
+<p>示例：</p>
+<blockquote>
+<p>区块中使用列表示例</p>
+<ul>
+<li>无序第一项  </li>
+<li>无序第二项</li>
+</ul>
+<ol>
+<li>有序第一项  </li>
+<li>有序第二项</li>
+</ol>
+</blockquote>
+<h4 id="2-6-3-列表中使用区块"><a href="#2-6-3-列表中使用区块" class="headerlink" title="2.6.3 列表中使用区块"></a>2.6.3 列表中使用区块</h4><ul>
+<li>如果要在列表内放进区块，就需要在 &gt; 前添加四个空格的缩进。</li>
+</ul>
+<blockquote>
+<p>* 无序第一项<br>&nbsp;&nbsp;&nbsp;&nbsp;&gt;区块第一项<br>&nbsp;&nbsp;&nbsp;&nbsp;&gt;区块第二项<br>* 无序第二项<br>&nbsp;&nbsp;&nbsp;&nbsp;&gt;区块第一项<br>&nbsp;&nbsp;&nbsp;&nbsp;&gt;区块第二项 </p>
+</blockquote>
+<p>示例：</p>
+<ul>
+<li>无序第一项  <blockquote>
+<p>区块第一项<br>区块第二项</p>
+</blockquote>
+</li>
+<li>无序第二项  <blockquote>
+<p>区块第一项<br>区块第二项</p>
+</blockquote>
+</li>
+</ul>
+<p>P.S. 有序列表也类似请参考<a href="#263-%E5%88%97%E8%A1%A8%E4%B8%AD%E4%BD%BF%E7%94%A8%E5%8C%BA%E5%9D%97">2.6.3</a>与<a href="#25-%E5%88%97%E8%A1%A8%E6%A0%BC%E5%BC%8F">2.5</a>。</p>
+<hr>
+<h3 id="2-7-转义"><a href="#2-7-转义" class="headerlink" title="2.7 转义"></a>2.7 转义</h3><ul>
+<li>Markdown 使用了很多特殊符号来表示特定的意义，如果需要显示特定的符号则需要使用转义字符，Markdown 使用反斜杠<code>\</code>转义特殊字符。</li>
+</ul>
+<blockquote>
+<p>\ * \* 文本字符 \ *\ *</p>
+</blockquote>
+<p>示例:</p>
+<blockquote>
+<p>**文本字符**</p>
+</blockquote>
+<ul>
+<li>Markdown 支持以下这些符号前面加上反斜杠来帮助插入普通的符号包括<code>\</code>本身：</li>
+</ul>
+<blockquote>
+<p>\   反斜线<br>&#96;   反引号<br>*   星号<br>_   下划线<br>{}  花括号<br>[]  方括号<br>()  小括号<br>#   井字号<br>+   加号<br>-   减号<br>.   英文句点<br>!   感叹号</p>
+</blockquote>
+<p>P.S. 转义在区块引用<a href="#26-%E5%8C%BA%E5%9D%97%E5%BC%95%E7%94%A8">2.6</a>中也是有效的。</p>
+<hr>
+<h3 id="2-8-代码"><a href="#2-8-代码" class="headerlink" title="2.8 代码"></a>2.8 代码</h3><ul>
+<li>Markdown在写代码笔记或者在撰写帮助文档的时候，可以让其更加规范、简洁、易懂。</li>
+</ul>
+<h4 id="2-8-1-行内代码（片段的代码）"><a href="#2-8-1-行内代码（片段的代码）" class="headerlink" title="2.8.1 行内代码（片段的代码）"></a>2.8.1 行内代码（片段的代码）</h4><ul>
+<li>如果是段落上的一个函数或片段的代码可以用反引号“ &#96; ”把它包起来。</li>
+</ul>
+<blockquote>
+<p>`printf(“Hello World”);&#96;</p>
+</blockquote>
+<p>示例：<br><code>printf(&quot;Hello World&quot;);</code></p>
+<h4 id="2-8-2-代码块区块"><a href="#2-8-2-代码块区块" class="headerlink" title="2.8.2 代码块区块"></a>2.8.2 代码块区块</h4><ul>
+<li>Markdown可以用 “ &#96;&#96;&#96; ” 来包围一段代码，并指定一种语言（也可以不指定）。</li>
+</ul>
+<blockquote>
+<p>`&#96;&#96;C {.line-numbers} &#x2F;&#x2F;指定一种语言例如C语言。{.line-numbers}表示显示代码行数（基于Markdown Preview Enhanced插件）<br>#include &lt;stdio.h&gt;<br>int main()<br>{<br>printf(“Hello World”);<br>return 0;<br>}<br>`&#96;&#96;&nbsp; &#x2F;&#x2F;引用结束</p>
+</blockquote>
+<p>示例:</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs C&#123;.line-numbers&#125;">#include &lt;stdio.h&gt;<br>int main()<br>&#123;<br>printf(&quot;Hello World&quot;);<br>return 0;<br>&#125;<br></code></pre></td></tr></table></figure>
+
+<ul>
+<li>或者你可以用第二种方法  </li>
+<li>代码块前后需要有至少一个空行，且每行代码前需要有至少两个<code>Tab</code>或四个空格。</li>
+</ul>
+<blockquote>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;#include &lt;stdio.h&gt;&#x2F;&#x2F;前面有四个空格<br>&nbsp;&nbsp;&nbsp;&nbsp;int main()&#x2F;&#x2F;前面有四个空格<br>&nbsp;&nbsp;&nbsp;&nbsp;{&#x2F;&#x2F;前面有四个空格<br>&nbsp;&nbsp;&nbsp;&nbsp;printf(“Hello World”);&#x2F;&#x2F;前面有四个空格<br>&nbsp;&nbsp;&nbsp;&nbsp;return 0;&#x2F;&#x2F;前面有四个空格<br>&nbsp;&nbsp;&nbsp;&nbsp;}&#x2F;&#x2F;前面有四个空格</p>
+</blockquote>
+<p>示例：  </p>
+<pre><code class="hljs">#include &lt;stdio.h&gt;
+int main()
+{
+printf(&quot;Hello World&quot;);
+return 0;
+}
+</code></pre>
+<hr>
+<h3 id="2-9-超链接"><a href="#2-9-超链接" class="headerlink" title="2.9 超链接"></a>2.9 超链接</h3><ul>
+<li>Markdown中的文本可以用下面的方式插入超链接</li>
+</ul>
+<blockquote>
+<p>[超链接名称](超链接地址)</p>
+</blockquote>
+<p><a target="_blank" rel="noopener" href="https://www.stayrabbit.top/">https://www.stayrabbit.top/</a></p>
+<p>示例：</p>
+<p><a target="_blank" rel="noopener" href="https://www.stayrabbit.top/">超链接</a>  </p>
+<ul>
+<li>或者可以直接引用链接</li>
+</ul>
+<blockquote>
+<p>&lt;超链接地址&gt;</p>
+</blockquote>
+<p>示例：</p>
+<p><a target="_blank" rel="noopener" href="https://www.stayrabbit.top/">https://www.stayrabbit.top/</a></p>
+<h4 id="2-9-1-超链接的高级用法"><a href="#2-9-1-超链接的高级用法" class="headerlink" title="2.9.1 超链接的高级用法"></a>2.9.1 超链接的高级用法</h4><ul>
+<li>Markdown还可以通过一个变量名称来设置一个超链接，在后面进行变量的赋值。</li>
+</ul>
+<blockquote>
+<p>[定义一个超链接名称][定义一个超链接变量名称]&nbsp;<br>[超链接变量名称]:https:\<a target="_blank" rel="noopener" href="http://www.stayrabbit.top/">www.stayrabbit.top</a> &#x2F;&#x2F;需跟上面定义的变量名称相对应:后面接地址</p>
+</blockquote>
+<p>示例：</p>
+<p> <a target="_blank" rel="noopener" href="http://www.stayrabbit.top/">2.9.1的示例</a></p>
+<p> P.S. 查看本篇Markdown的源代码，这里把<code>example</code>用作超链接的变量名称，把<code>2.9.1的示例</code>用作超链接的名称</p>
+<hr>
+<h3 id="2-10-插入图片"><a href="#2-10-插入图片" class="headerlink" title="2.10 插入图片"></a>2.10 插入图片</h3><ul>
+<li>在Markdown中插入图片</li>
+</ul>
+<blockquote>
+<p>![图片属性名称](图片的地址 “图片提示语”) &#x2F;&#x2F;“图片提示语”可以不填  </p>
+</blockquote>
+<blockquote>
+<p>![图片属性名称](<a target="_blank" rel="noopener" href="https://avatars.githubusercontent.com/u/59606047?s=400&u=155fe46660bc002266cbcba0719bdda83d79edb4&v=4">https://avatars.githubusercontent.com/u/59606047?s=400&amp;u=155fe46660bc002266cbcba0719bdda83d79edb4&amp;v=4</a> “示例图片提示语”)</p>
+</blockquote>
+<p>示例<br><img src="https://avatars.githubusercontent.com/u/59606047?s=400&u=155fe46660bc002266cbcba0719bdda83d79edb4&v=4" srcset="/img/loading.gif" lazyload alt="图片属性名称" title="示例图片提示语"></p>
+<ul>
+<li>或者引用文件中的相对地址</li>
+</ul>
+<blockquote>
+<p>![图片属性名称](&#x2F;data&#x2F;image&#x2F;icon.jpg “图片提示语”)  &#x2F;&#x2F;“图片提示语”可以不填</p>
+</blockquote>
+<p>示例：</p>
+<p><img src="/data/image/icon.jpg" srcset="/img/loading.gif" lazyload alt="相对地址图片名称" title="示例图片提示语"></p>
+<h4 id="2-10-1-指定图片的高度与宽度"><a href="#2-10-1-指定图片的高度与宽度" class="headerlink" title="2.10.1 指定图片的高度与宽度"></a>2.10.1 指定图片的高度与宽度</h4><ul>
+<li>Markdown不能指定图片的高度与宽度，如果你需要改变的话可以用HTML的<code>&lt;img&gt;</code>标签</li>
+</ul>
+<blockquote>
+<p>&lt;img decoding&#x3D;”async” src&#x3D;”&#x2F;data&#x2F;image&#x2F;icon.jpg” width&#x3D;”10%” title&#x3D;”img标签的示例” &gt;</p>
+</blockquote>
+<p>示例：</p>
+<blockquote>
+<img decoding="async" src="/data/image/icon.jpg" srcset="/img/loading.gif" lazyload width="10%" title="img标签的示例"></blockquote>
+<h3 id="2-11-表格"><a href="#2-11-表格" class="headerlink" title="2.11 表格"></a>2.11 表格</h3><ul>
+<li>Markdown可以在做笔记或者撰写文档的时候使用表格用<code>|</code>来分隔不同的单元格,使用<code>-</code>来分隔其他表头和行</li>
+</ul>
+<blockquote>
+<p>| 表头1 | 表头2 |<br>| —- | —- |<br>| 单元格 | 单元格 |<br>| 单元格 | 单元格 |</p>
+</blockquote>
+<p>示例：</p>
+<table>
+<thead>
+<tr>
+<th>表头1</th>
+<th>表头2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>单元格</td>
+<td>单元格</td>
+</tr>
+<tr>
+<td>单元格</td>
+<td>单元格</td>
+</tr>
+</tbody></table>
+<h4 id="2-11-1-表格的对齐"><a href="#2-11-1-表格的对齐" class="headerlink" title="2.11.1 表格的对齐"></a>2.11.1 表格的对齐</h4><ul>
+<li><p>表格中的内容可以相对于表格对齐</p>
+</li>
+<li><p><code>:-</code>居左对齐</p>
+</li>
+<li><p><code>:-:</code>居中对齐</p>
+</li>
+<li><p><code>-:</code>居右对齐</p>
+</li>
+</ul>
+<p>示例：</p>
+<table>
+<thead>
+<tr>
+<th align="left">居左对齐</th>
+<th align="center">居中对齐</th>
+<th align="right">居右对齐</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">单元格</td>
+<td align="center">单元格</td>
+<td align="right">单元格</td>
+</tr>
+<tr>
+<td align="left">单元格</td>
+<td align="center">单元格</td>
+<td align="right">单元格</td>
+</tr>
+</tbody></table>
+<h3 id="2-12-注释"><a href="#2-12-注释" class="headerlink" title="2.12 注释"></a>2.12 注释</h3><ul>
+<li>Markdown的注释与HTML的注释类似可以在源代码中标识一段而不被渲染出来</li>
+</ul>
+<blockquote>
+<p>&lt;!--注释--&gt;</p>
+</blockquote>
+<p>示例：  </p>
+<!--注释的示例-->
+
+<p>P.S.结合源代码来查看示例</p>
+<h2 id="三、参考文献"><a href="#三、参考文献" class="headerlink" title="三、参考文献"></a>三、参考文献</h2><ol>
+<li>Markdown - 维基百科，自由的百科全书 -wiki- <a target="_blank" rel="noopener" href="https://zh.wikipedia.org/wiki/Markdown">https://zh.wikipedia.org/wiki/Markdown</a>  </li>
+<li>第 3 期、写作：使用 Markdown 记笔记入门 -知乎- <a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/496076040">https://zhuanlan.zhihu.com/p/496076040</a></li>
+<li>runoob Markdown教程 -runoob.com- <a target="_blank" rel="noopener" href="https://www.runoob.com/markdown/md-tutorial.html">https://www.runoob.com/markdown/md-tutorial.html</a></li>
+</ol>
+<h2 id="四、扩展阅读"><a href="#四、扩展阅读" class="headerlink" title="四、扩展阅读"></a>四、扩展阅读</h2><ol>
+<li>Markdown 写作规范和格式规范 -腾讯云|开发者社区- <a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2087118">https://cloud.tencent.com/developer/article/2087118</a>  </li>
+<li>Markdown 编写规范 -Github- <a target="_blank" rel="noopener" href="https://github.com/fex-team/styleguide/blob/master/markdown.md">https://github.com/fex-team/styleguide/blob/master/markdown.md</a></li>
+<li>Markdown style guide -Github- <a target="_blank" rel="noopener" href="https://github.com/google/styleguide/blob/gh-pages/docguide/style.md">https://github.com/google/styleguide/blob/gh-pages/docguide/style.md</a></li>
+<li>搭建 Markdown 强大写作环境（VSCode）-知乎- <a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/139140492">https://zhuanlan.zhihu.com/p/139140492</a></li>
+<li>计算机学生的第零课 -OrangeX4’s Blog- <a target="_blank" rel="noopener" href="https://orangex4.cool/post/lesson-zero-for-cs-students/">https://orangex4.cool/post/lesson-zero-for-cs-students/</a></li>
+</ol>
+<h2 id="后续将继续更新其他高级用法…"><a href="#后续将继续更新其他高级用法…" class="headerlink" title="后续将继续更新其他高级用法…"></a>后续将继续更新其他高级用法…</h2><p><a target="_blank" rel="noopener" href="https://htmlpreview.github.io/?https://github.com/NgaiYeanCoi/NYC-Notes/blob/master/%E7%BC%96%E7%A8%8B%E7%B1%BB/LaTex/LaTex.html">LaTex</a></p>
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/tools/" class="category-chain-item">tools</a>
+  
+  
+    <span>></span>
+    
+  <a href="/categories/tools/markdown/" class="category-chain-item">markdown</a>
+  
+  
+
+  
+
+      </span>
+    
+  
+</span>
+
+    </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/Markdown/" class="print-no-link">#Markdown</a>
+      
+        <a href="/tags/Writing/" class="print-no-link">#Writing</a>
+      
+        <a href="/tags/Docs/" class="print-no-link">#Docs</a>
+      
+    </div>
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>Markdown 使用教程</div>
+      <div>https://blog.nyc1.xyz/2023/11/04/MarkDown的使用教程/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>NgaiYeanCoi</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2023年11月4日</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>更新于</div>
+          <div>2026年6月27日</div>
+        </div>
+      
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-cc-by"></i>
+                  </span>
+                </a>
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="SA - 相同方式共享">
+                    <i class="iconfont icon-cc-sa"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                      <a href="/2024/03/17/hexo/" title="Hexo 常用命令记录">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">Hexo 常用命令记录</span>
+                        <span class="visible-mobile">上一篇</span>
+                      </a>
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+      <div class="footer-brand">NgaiYeanCoi</div>
+<div class="footer-links">
+  <a href="/about/">关于</a>
+  <span>·</span>
+  <a href="/archives/">归档</a>
+  <span>·</span>
+  <a href="/tags/">标签</a>
+  <span>·</span>
+  <a href="/atom.xml">RSS</a>
+  <span>·</span>
+  <a href="https://github.com/NgaiYeanCoi" target="_blank" rel="nofollow noopener">GitHub</a>
+</div>
+<div class="footer-meta">© <span id="footer-year">2026</span> NgaiYeanCoi. Built with <a href="https://hexo.io" target="_blank" rel="nofollow noopener">Hexo</a> and <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener">Fluid</a>.</div>
+<script>
+  document.getElementById("footer-year").textContent = new Date().getFullYear();
+</script>
+
+    </div>
+  
+  
+    <div class="statistics">
+  
+  
+
+  
+    
+      <span id="busuanzi_container_site_pv" style="display: none">
+        总访问量 
+        <span id="busuanzi_value_site_pv"></span>
+         次
+      </span>
+    
+    
+      <span id="busuanzi_container_site_uv" style="display: none">
+        总访客数 
+        <span id="busuanzi_value_site_uv"></span>
+         人
+      </span>
+    
+    
+
+  
+
+</div>
+
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  var relativeDate = function() {
+    var updatedTime = document.getElementById('updated-time');
+    if (updatedTime) {
+      var text = updatedTime.textContent;
+      var reg = /\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})/;
+      var matchs = text.match(reg);
+      if (matchs) {
+        var relativeTime = moment(matchs[0]).fromNow();
+        updatedTime.textContent = text.replace(reg, relativeTime);
+      }
+      updatedTime.style.display = '';
+    }
+  };
+  Fluid.utils.createScript('https://lib.baomitu.com/moment.js/2.29.4/moment.min.js', function() {
+    if (!'zh-cn'.startsWith('en')) {
+      Fluid.utils.createScript('https://lib.baomitu.com/moment.js/2.29.4/locale/zh-cn.min.js', function() {
+        relativeDate();
+      });
+    } else {
+      relativeDate();
+    }
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    function isExpandAllEnabled() {
+      return CONFIG.toc && CONFIG.toc.expand_all === true;
+    }
+    function expandAllToc() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .tocbot-is-collapsed').removeClass('tocbot-is-collapsed');
+    }
+    function updateTocToggle($li, $childList) {
+      var $toggle = $li.children('.toc-toggle');
+      if ($toggle.length === 0) { return; }
+      var collapsed = $childList.hasClass('tocbot-is-collapsed');
+      $toggle
+        .toggleClass('toc-toggle-collapsed', collapsed)
+        .toggleClass('toc-toggle-expanded', !collapsed);
+    }
+    function bindTocToggle() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .toc-list-item').each(function() {
+        var $li = jQuery(this);
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) {
+          if ($li.children('.toc-toggle').length === 0) {
+            $li.prepend('<span class="toc-toggle toc-toggle-placeholder" aria-hidden="true">›</span>');
+          }
+          return;
+        }
+
+        if ($li.children('.toc-toggle').length === 0) {
+          $li.prepend('<span class="toc-toggle toc-toggle-expanded" aria-hidden="true">›</span>');
+        }
+        updateTocToggle($li, $childList);
+      });
+      jQuery('#toc-body').off('click.tocToggle').on('click.tocToggle', '.toc-toggle', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var $li = jQuery(this).parent('.toc-list-item');
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) { return; }
+        $childList.toggleClass('tocbot-is-collapsed');
+        updateTocToggle($li, $childList);
+      });
+      if (!window.__tocToggleObserver) {
+        window.__tocToggleObserver = new MutationObserver(function(mutations) {
+          mutations.forEach(function(mutation) {
+            if (mutation.type !== 'attributes' || mutation.attributeName !== 'class') { return; }
+            var $list = jQuery(mutation.target);
+            var $li = $list.parent('.toc-list-item');
+            if ($li.length === 0) { return; }
+            updateTocToggle($li, $list);
+          });
+        });
+        jQuery('#toc-body ol').each(function() {
+          window.__tocToggleObserver.observe(this, { attributes: true });
+        });
+      }
+    }
+    var tocConfig = Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc);
+    if (isExpandAllEnabled()) {
+      tocConfig.collapseDepth = 6;
+    }
+    window.tocbot.init(tocConfig);
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+    expandAllToc();
+    bindTocToggle();
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+        expandAllToc();
+        bindTocToggle();
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  <script defer src="/js/openkounter.js" ></script>
+
+  <script  src="/js/local-search.js" ></script>
+
+  <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>
