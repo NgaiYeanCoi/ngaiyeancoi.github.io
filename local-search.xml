@@ -22,13 +22,13 @@
     
     <tags>
       
-      <tag>REALITY</tag>
-      
-      <tag>TLS</tag>
+      <tag>Proxy</tag>
       
       <tag>VPS</tag>
       
-      <tag>Proxy</tag>
+      <tag>REALITY</tag>
+      
+      <tag>TLS</tag>
       
       <tag>Network</tag>
       
@@ -273,15 +273,15 @@
     
     <tags>
       
-      <tag>VPS</tag>
-      
-      <tag>Proxy</tag>
-      
       <tag>GOST</tag>
       
       <tag>Tunnel</tag>
       
+      <tag>Proxy</tag>
+      
       <tag>Systemd</tag>
+      
+      <tag>VPS</tag>
       
     </tags>
     

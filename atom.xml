@@ -18,10 +18,10 @@
     </author>
     <category term="lab" scheme="https://blog.nyc1.xyz/categories/lab/"/>
     <category term="network-proxy" scheme="https://blog.nyc1.xyz/categories/lab/network-proxy/"/>
+    <category term="Proxy" scheme="https://blog.nyc1.xyz/tags/Proxy/"/>
+    <category term="VPS" scheme="https://blog.nyc1.xyz/tags/VPS/"/>
     <category term="REALITY" scheme="https://blog.nyc1.xyz/tags/REALITY/"/>
     <category term="TLS" scheme="https://blog.nyc1.xyz/tags/TLS/"/>
-    <category term="VPS" scheme="https://blog.nyc1.xyz/tags/VPS/"/>
-    <category term="Proxy" scheme="https://blog.nyc1.xyz/tags/Proxy/"/>
     <category term="Network" scheme="https://blog.nyc1.xyz/tags/Network/"/>
     <id>https://blog.nyc1.xyz/2025/01/19/%E5%85%B3%E4%BA%8E%E9%85%8D%E7%BD%AEReality%E7%9A%84%E5%8A%A0%E5%88%86%E9%A1%B9/</id>
     <link href="https://blog.nyc1.xyz/2025/01/19/%E5%85%B3%E4%BA%8E%E9%85%8D%E7%BD%AEReality%E7%9A%84%E5%8A%A0%E5%88%86%E9%A1%B9/"/>
@@ -147,11 +147,11 @@
     </author>
     <category term="lab" scheme="https://blog.nyc1.xyz/categories/lab/"/>
     <category term="network-proxy" scheme="https://blog.nyc1.xyz/categories/lab/network-proxy/"/>
-    <category term="VPS" scheme="https://blog.nyc1.xyz/tags/VPS/"/>
-    <category term="Proxy" scheme="https://blog.nyc1.xyz/tags/Proxy/"/>
     <category term="GOST" scheme="https://blog.nyc1.xyz/tags/GOST/"/>
     <category term="Tunnel" scheme="https://blog.nyc1.xyz/tags/Tunnel/"/>
+    <category term="Proxy" scheme="https://blog.nyc1.xyz/tags/Proxy/"/>
     <category term="Systemd" scheme="https://blog.nyc1.xyz/tags/Systemd/"/>
+    <category term="VPS" scheme="https://blog.nyc1.xyz/tags/VPS/"/>
     <id>https://blog.nyc1.xyz/2024/03/27/%E5%88%A9%E7%94%A8gost%E4%B8%AD%E8%BD%AC%E9%9A%A7%E9%81%93%E4%B8%AD%E8%BD%AC%E5%8A%A0%E5%AF%86/</id>
     <link href="https://blog.nyc1.xyz/2024/03/27/%E5%88%A9%E7%94%A8gost%E4%B8%AD%E8%BD%AC%E9%9A%A7%E9%81%93%E4%B8%AD%E8%BD%AC%E5%8A%A0%E5%AF%86/"/>
     <published>2024-03-27T14:34:43.000Z</published>
