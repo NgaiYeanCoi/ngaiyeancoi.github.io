@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>NgaiYeanCoi</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <icon>https://blog.nyc1.xyz/icon.png</icon>
+  <id>https://blog.nyc1.xyz/</id>
+  <link href="https://blog.nyc1.xyz/" rel="alternate"/>
+  <link href="https://blog.nyc1.xyz/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, NgaiYeanCoi</rights>
+  <subtitle>Welcome to my blog!</subtitle>
+  <title>NgaiYeanCoi's blog</title>
+  <updated>2026-06-26T09:54:20.493Z</updated>
+  <entry>
+    <author>
+      <name>NgaiYeanCoi</name>
+    </author>
+    <id>https://blog.nyc1.xyz/2026/06/26/hello-world/</id>
+    <link href="https://blog.nyc1.xyz/2026/06/26/hello-world/"/>
+    <published>2026-06-26T09:54:20.493Z</published>
+    <summary>
+      <![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a>]]>
+    </summary>
+    <title>Hello World</title>
+    <updated>2026-06-26T09:54:20.493Z</updated>
+  </entry>
+</feed>
